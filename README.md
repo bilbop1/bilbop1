@@ -9,7 +9,7 @@ Portfolio & work overview: **[bilbop.org/work](https://bilbop.org/work)** | Cont
 ## Focus
 
 - **Approval-gated AI workflows:** Keeping credentials local, running deterministic checks before anything ships, and leaving the human in the approval seat.
-- **OpenAI, Codex, Claude Code & MCP tooling:** Turning multi-step operational bottlenecks into clean interfaces and repeatable scripts.
+- **Multi-model & MCP tooling:** Daily operator across Codex, ChatGPT, Claude Code, Gemini, local open-weight models (such as Whisper), and T3 Code, turning multi-step bottlenecks into clean interfaces and repeatable scripts.
 - **Small-business web & operations:** Hands-on e-commerce operations, local trades websites with structured SEO data, and zero-jargon onboarding.
 
 ## Tech Stack
