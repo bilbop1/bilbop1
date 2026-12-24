@@ -10,7 +10,7 @@ Portfolio & work overview: **[bilbop.org/work](https://bilbop.org/work)** | Hub:
 
 - **Multi-model & MCP tooling:** Daily operator across Codex, ChatGPT, Claude Code, Gemini, and local open-weight models (such as Whisper), orchestrated in multi-agent workspaces like T3 Code to turn multi-step bottlenecks into clean interfaces and repeatable scripts.
 - **Approval-gated workflows & QA:** Blind comparator testing, deterministic verification, and keeping the human in the approval seat before anything ships.
-- **Small-business web & operations:** Hands-on e-commerce operations, local trades websites with structured SEO data, and zero-jargon onboarding.
+- **Small-business web & operations:** Hands-on e-commerce operations, local trades claim-verified workflows, and zero-jargon onboarding.
 
 ## Tech Stack
 
@@ -20,7 +20,8 @@ Portfolio & work overview: **[bilbop.org/work](https://bilbop.org/work)** | Hub:
 
 | Project | What it does | Links |
 | --- | --- | --- |
+| **[proof-loop](https://github.com/bilbop1/proof-loop)** | Multi-project agent orchestration and blind verification toolkit. Splits the agent doing the work from an independent blind judge and turns repeated misses into permanent code rules. | [Source](https://github.com/bilbop1/proof-loop) |
+| **[ContentOS GUI](https://github.com/bilbop1/contentos-gui)** | Local-only review desk, timeline and voice editor, and upload-ready approval gate for videos and social posts. Plugs straight into proof-loop with human-only publishing. | [Source](https://github.com/bilbop1/contentos-gui) |
 | **[Creator Launch Alpha](https://github.com/bilbop1/creator-launch-alpha)** | Open-source Codex and Claude Code workflow toolkit turning two plain-English inputs into research, scripts, audio, and blind-tested video edits behind a human-only publish gate. | [Source](https://github.com/bilbop1/creator-launch-alpha) |
-| **[Local Trades Web Template](https://github.com/bilbop1/plumbers)** | Mobile-first Astro 5 and Cloudflare local-service site with LocalBusiness, Service, and FAQ schema markup. | [Source](https://github.com/bilbop1/plumbers) |
 
 [Full work overview](https://bilbop.org/work) · [All repositories](https://github.com/bilbop1?tab=repositories) · [bilbop.org](https://bilbop.org/)
